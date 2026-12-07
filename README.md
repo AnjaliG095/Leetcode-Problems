@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0238-product-of-array-except-self) |
 | [0704-binary-search](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0704-binary-search) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1512-number-of-good-pairs](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/1512-number-of-good-pairs) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/2798-number-of-employees-who-met-the-target) |
 | [3024-type-of-triangle](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/3024-type-of-triangle) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0367-valid-perfect-square) |
 | [0507-perfect-number](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0507-perfect-number) |
+| [1512-number-of-good-pairs](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/1512-number-of-good-pairs) |
 | [2409-count-days-spent-together](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/2409-count-days-spent-together) |
 | [3024-type-of-triangle](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/3024-type-of-triangle) |
 | [3360-stone-removal-game](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/3360-stone-removal-game) |
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0567-permutation-in-string](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0567-permutation-in-string) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1512-number-of-good-pairs](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
 | ------- |
@@ -101,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0387-first-unique-character-in-a-string) |
+| [1512-number-of-good-pairs](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/1512-number-of-good-pairs) |
 ## Binary Search
 |  |
 | ------- |
