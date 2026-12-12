@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0171-excel-sheet-column-number](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0171-excel-sheet-column-number) |
 | [0263-ugly-number](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0263-ugly-number) |
 | [0342-power-of-four](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0367-valid-perfect-square) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0125-valid-palindrome) |
+| [0171-excel-sheet-column-number](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0171-excel-sheet-column-number) |
 | [0344-reverse-string](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0567-permutation-in-string](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0567-permutation-in-string) |
