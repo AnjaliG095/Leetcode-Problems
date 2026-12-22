@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0367-valid-perfect-square) |
 | [0507-perfect-number](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0507-perfect-number) |
+| [1486-xor-operation-in-an-array](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/1486-xor-operation-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/1512-number-of-good-pairs) |
 | [2409-count-days-spent-together](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/2409-count-days-spent-together) |
 | [3024-type-of-triangle](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/3024-type-of-triangle) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0342-power-of-four](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0342-power-of-four) |
+| [1486-xor-operation-in-an-array](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/1486-xor-operation-in-an-array) |
 ## Recursion
 |  |
 | ------- |
