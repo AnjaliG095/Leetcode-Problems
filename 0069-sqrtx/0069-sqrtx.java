@@ -1,37 +1,23 @@
 class Solution {
     public int mySqrt(int x) {
-
-        // Base cases
-        if (x == 0 || x == 1) {
-            return x;
+        if(x<2){
+            return x ;
         }
+        int left = 1 ;
+        int right = x/2;
+        while(left<=right){
+            int mid = left +(right-left)/2;
+            long sq = (long) mid * mid;
 
-        int left = 1;
-        int right = x;
-        int ans = 0;
-
-        while (left <= right) {
-
-            int mid = left + (right - left) / 2;
-
-            // Use long to avoid integer overflow
-            long square = (long) mid * mid;
-
-            if (square == x) {
-                return mid;
+            if(sq==x)return (int) mid;
+            if(sq<x){
+                left = mid+1;
             }
-
-            // Mid is too small
-            if (square < x) {
-                ans = mid;          // Store possible answer
-                left = mid + 1;
-            }
-            // Mid is too large
             else {
-                right = mid - 1;
+                right = mid - 1 ;
             }
         }
+        return right ;
 
-        return ans;
     }
 }
