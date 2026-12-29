@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0162-find-peak-element) |
+| [0189-rotate-array](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0238-product-of-array-except-self) |
 | [0704-binary-search](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0704-binary-search) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0171-excel-sheet-column-number](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0171-excel-sheet-column-number) |
+| [0189-rotate-array](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0263-ugly-number) |
 | [0342-power-of-four](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0342-power-of-four) |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0567-permutation-in-string) |
