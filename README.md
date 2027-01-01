@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0035-search-insert-position) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0704-binary-search) |
 ## Sliding Window
@@ -173,4 +174,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/AnjaliG095/Leetcode-Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
